@@ -1,0 +1,20 @@
+
+# Dashboard
+streamlit>=1.36
+plotly>=5.22
+
+# Data and machine learning
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+
+# Sentiment polarity
+vaderSentiment>=3.3.2
+
+# Image and video processing
+Pillow>=10.3
+opencv-python-headless>=4.10
+ImageHash>=4.3.1
+
+# Testing
+pytest>=8.2
